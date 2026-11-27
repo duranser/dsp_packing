@@ -125,4 +125,8 @@ resource utilization in applications where multiple multiplication
 operations share a common operand, such as digital signal processing,
 image processing, matrix operations, and neural network acceleration.
 
+## References
 
+[1] AMD Xilinx, (2018). 7 Series DSP48E1 Slice User Guide, AMD Xilinx.
+
+[2] AMD Xilinx, (2021). UltraScale Architecture DSP Slice User Guide, AMD Xilinx, v1.11 edition, https://docs.amd.com/v/u/en-US/ug579-ultrascale-dsp.
